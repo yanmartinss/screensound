@@ -1,4 +1,4 @@
-package br.com.swgdigital.model;
+package br.com.swgdigital.screensound.model;
 
 public enum TipoArtista {
     SOLO,
